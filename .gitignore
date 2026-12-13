@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+node_modules/
+frontend/.next/
+frontend/out/
+.DS_Store
+jwt_secret.txt
