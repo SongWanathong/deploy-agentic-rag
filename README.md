@@ -1,6 +1,6 @@
 # deploy-agentic-rag
 
-Full-stack Agentic RAG workbench ต่อยอดจาก Session 3 สู่สถาปัตยกรรมระดับ Production (FastAPI + PydanticAI + Docling + PostgreSQL `pgvector` + FlashRank + Langfuse + Next.js).
+Full-stack Agentic RAG workbench สถาปัตยกรรมระดับ Production (FastAPI + PydanticAI + Docling + PostgreSQL `pgvector` + FlashRank + Langfuse + Next.js).
 
 ## Stack หลัก
 
