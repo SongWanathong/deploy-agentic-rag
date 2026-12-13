@@ -1,0 +1,5 @@
+{"id": "q1", "category": "overview", "question": "What is this paper about?", "expected_keywords": ["DeepSeek-R1", "reasoning", "reinforcement learning"]}
+{"id": "q2", "category": "comparison", "question": "What is the difference between DeepSeek-R1 and DeepSeek-R1-Zero?", "expected_keywords": ["cold-start", "SFT", "readability", "RL"]}
+{"id": "q3", "category": "specific", "question": "What is RL and how does it help reasoning?", "expected_keywords": ["reinforcement learning", "CoT", "reflection", "verification"]}
+{"id": "q4", "category": "specific", "question": "How does distillation affect smaller dense models in the paper?", "expected_keywords": ["distillation", "Qwen", "Llama"]}
+{"id": "q5", "category": "specific", "question": "What reward modeling approach was used during RL training?", "expected_keywords": ["accuracy", "format", "rule-based"]}
